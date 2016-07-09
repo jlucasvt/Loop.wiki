@@ -6,8 +6,8 @@ This walkthrough is meant to help document how to get Loop working on your iPhon
 The following hardware is required to build/compile and run Loop as an Artificial Pancreas System.
 
 ### 1.1  Hardware
-#### Medtronic Pump
-#### Dexcom G4 with Share or Dexcom G5
+#### Medtronic Insulin Pump
+#### Dexcom G5 or Dexcom G4 with Share Reciever
 #### RileyLink
 #### Apple iPhone
 #### Apple Macintosh Computer
