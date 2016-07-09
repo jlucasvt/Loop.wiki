@@ -13,7 +13,7 @@ The following hardware is required to build/compile and run Loop as an Artificia
 #### Apple Macintosh Computer
 
 ### 1.2  Software
-#### Cloned or Forked Git of Loop iOS App
+#### Cloned or Forked Git Repo of Loop iOS App
 #### Cloned or Forked Git Repo of RileyLink iOS App
 #### X-Code 7
 #### Apple Developer License
