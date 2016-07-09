@@ -25,3 +25,8 @@ The following hardware is required to build/compile and run Loop as an Artificia
 ### Dexcom Setup
 ### Pump Setup
 
+## 3. Phase 2 Configuring and Running Loop
+#### Loop Settings
+#### Carb Entry
+#### Bolus Calc
+#### Closing the Loop
