@@ -19,17 +19,19 @@ TODO >>> Couple of paragraphs on G5 and G4 and usage Offline.
 #### RileyLink
 TODO >>> Paragraph and Graphic on what RileyLink is (BLE to SUBGRF)
 
-TODO >>> Link to RileyLink Github
+[Link to RileyLink Github](https://github.com/ps2/rileylink)
 
-TODO >>> Link to RileyLink Ordersite
+[Link to RileyLink Ordersite](https://getrileylink.azurewebsites.net/)
 
 #### Apple iPhone
 
 TODO >>> Info on iPhone Models to use 5s and above?
 
-#### Apple Macintosh Computer
+#### Apple Macintosh Computer / Virtual PC
 
-TODO >>> Base OS and Recommended min Hardware required to run Xcode 7
+TODO >>> Base MacOS and Recommended min Hardware required to run Xcode 7 [OSX El Capitan Requirements (needed to run Xcode 7)](https://support.apple.com/en-us/HT201475)
+
+Link and info on using VM for MacOS Dev [MacOS Dev using Virtual PC](https://blog.udemy.com/xcode-on-windows/)
 
 ### 1.2  Software
 #### Cloned or Forked Git Repo of Loop iOS App
