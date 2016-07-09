@@ -29,9 +29,9 @@ TODO >>> Info on iPhone Models to use 5s and above?
 
 #### Apple Macintosh Computer / Virtual PC
 
-TODO >>> Base MacOS and Recommended min Hardware required to run Xcode 7 [OSX El Capitan Requirements (needed to run Xcode 7)](https://support.apple.com/en-us/HT201475)
+[Apple OSX El Capitan Hardware Requirements needed to run Xcode 7](https://support.apple.com/en-us/HT201475)
 
-Link and info on using VM for MacOS Dev [MacOS Dev using Virtual PC](https://blog.udemy.com/xcode-on-windows/)
+[MacOS iPhone Development using Virtual PC](https://blog.udemy.com/xcode-on-windows/)
 
 ### 1.2  Software
 #### Cloned or Forked Git Repo of Loop iOS App
