@@ -27,6 +27,7 @@ The following hardware is required to build/compile and run Loop as an Artificia
 
 ## 3. Phase 2 Configuring and Running Loop
 #### Loop Settings
+#### Main Screen Functions and Data Displays
 #### Carb Entry
 #### Bolus Calc
 #### Closing the Loop
