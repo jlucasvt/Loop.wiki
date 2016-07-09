@@ -2,15 +2,34 @@
 
 This walkthrough is meant to help document how to get Loop working on your iPhone.
 
-## 1.  What is required
-The following hardware is required to build/compile and run Loop as an Artificial Pancreas System.
+## 1.  What is required to use LoopKit/Loop
+The following hardware and software are required to build/compile and run LoopKit/Loop as an Artificial Pancreas System on an iPhone.
 
 ### 1.1  Hardware
 #### Medtronic Insulin Pump
-#### Dexcom G5 or Dexcom G4 with Share Reciever
+TODO >>> List the Pumps Supported (Graphic from Readme.md)
+
+TODO >>> Instructions how to find your firmware.
+
+TODO >>> Link to OpenAps info on pumps
+
+#### Dexcom G5 or Dexcom G4 with Share Receiver
+TODO >>> Couple of paragraphs on G5 and G4 and usage Offline.
+
 #### RileyLink
+TODO >>> Paragraph and Graphic on what RileyLink is (BLE to SUBGRF)
+
+TODO >>> Link to RileyLink Github
+
+TODO >>> Link to RileyLink Ordersite
+
 #### Apple iPhone
+
+TODO >>> Info on iPhone Models to use 5s and above?
+
 #### Apple Macintosh Computer
+
+TODO >>> Base OS and Recommended min Hardware required to run Xcode 7
 
 ### 1.2  Software
 #### Cloned or Forked Git Repo of Loop iOS App
