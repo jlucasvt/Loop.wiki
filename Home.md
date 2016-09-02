@@ -1,4 +1,4 @@
-I am working on an iOS-Loop User Guide.  It is in Google docs format so that it can be edited in a traditional document workflow allowing for Auto referenced Table of Contents, Embedded Images, Simple Link editing (Yes Git Wiki is Horrible). This document is freely editable by anyone. (It looks great when exported to PDF for eReading)
+I am working on an iOS-Loop User Guide.  It is in Google docs format so that it can be edited in a traditional document workflow allowing for Auto referenced Table of Contents, Embedded Images, Simple Link editing (Yes Git Wiki is Horrible). This document is freely editable by anyone. (It looks great when exported to [PDF for eReading](https://drive.google.com/uc?export=download&id=10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto))
 
 [A Guide to iOS-Loop Artificial Pancreas](https://drive.google.com/open?id=10bxdk3NAR8wRjGyCjrTA5tfaHgyY9ALQMT0HcPOflto)
 
